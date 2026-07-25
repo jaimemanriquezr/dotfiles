@@ -1,0 +1,38 @@
+# --- General cache / state directories tools drop into .config ---
+*/cache/
+*/Cache/
+*/.cache/
+**/state/
+*.log
+*.lock
+*.pid
+
+# --- Neovim (only relevant if state leaks into .config; usually lives in ~/.local/state/nvim) ---
+nvim/.netrwhist
+nvim/lazy-lock.json.bak
+nvim/plugin/packer_compiled.lua
+# Note: nvim/ itself is a submodule — git tracks its pinned commit automatically,
+# don't add ignore rules for its internal files here; manage those in the nvim repo's own .gitignore
+
+# --- AeroSpace ---
+# (aerospace.toml itself should be tracked — no ignores needed here unless
+# a tool starts writing state/logs into aerospace/, in which case add below)
+
+# --- Common editor/OS cruft ---
+*.swp
+*.swo
+*~
+.DS_Store
+.directory
+
+# --- Secrets / credentials — never commit these ---
+**/*token*
+**/*secret*
+**/*.pem
+**/*.key
+**/credentials*
+!**/*.pub
+
+# --- Tool-specific junk that often ends up in .config ---
+mimeapps.list.bak
+*.tmp
