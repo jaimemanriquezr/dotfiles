@@ -1,0 +1,37 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "scryfall-search",
+  "title": "Scryfall Search",
+  "description": "Search Magic: The Gathering cards via Scryfall — prices, oracle text, and card pages.",
+  "icon": "command-icon.png",
+  "author": "Claude Fable 5",
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "scryfall-search",
+      "title": "Search Scryfall",
+      "subtitle": "Magic: The Gathering",
+      "description": "Search for MTG cards and view prices, type lines, and oracle text.",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.80.0",
+    "@raycast/utils": "^1.17.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "20.8.10",
+    "@types/react": "18.3.3",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.4.5"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
